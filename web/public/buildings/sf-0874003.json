@@ -1011,8 +1011,8 @@
     {
      "source": "DataSF DBI Notices of Violation",
      "datasetId": "nbtm-fbw5",
-     "recordId": "202660577-1427793",
-     "url": "https://data.sf.gov/resource/nbtm-fbw5.json?primary_key=202660577-1427793",
+     "recordId": "202660577-1427794",
+     "url": "https://data.sf.gov/resource/nbtm-fbw5.json?primary_key=202660577-1427794",
      "asOf": "2026-08-06",
      "rule": "block + lot, status active"
     }
@@ -1064,7 +1064,7 @@
    "origin": "public",
    "severity": "caution",
    "label": "4 BOILERS IN OPERATION",
-   "detail": "Boiler permits to operate issued 2026-07-16: 2 Cast Iron, 2 Water Tube. Location in the building is not stated.",
+   "detail": "Boiler permits to operate issued 2026-07-16: 2 Water Tube, 2 Cast Iron. Location in the building is not stated.",
    "anchor": {
     "kind": "building"
    },
@@ -1073,8 +1073,8 @@
     {
      "source": "DataSF Boiler Permits",
      "datasetId": "5dp4-gtxk",
-     "recordId": "168170",
-     "url": "https://data.sf.gov/resource/5dp4-gtxk.json?permit_number=168170",
+     "recordId": "168173",
+     "url": "https://data.sf.gov/resource/5dp4-gtxk.json?permit_number=168173",
      "asOf": "2026-07-16",
      "rule": "block + lot, status ISSUED"
     }
@@ -1389,11 +1389,11 @@
    "layer": "wind",
    "origin": "public",
    "severity": "caution",
-   "label": "WIND 6 MPH FROM NNW, SMOKE TO SSE",
-   "detail": "Model wind at 2026-12-15 19:15 local: 6.2 mph from the NNW (332 deg), gusts 8.9 mph, humidity 75%. Smoke and fire spread push toward the SSE: that side is the exposure. Next 6 h: gusts up to 9.2 mph; direction shifts by 45 deg or more. Forecast model, not a station reading.",
+   "label": "WIND 7 MPH FROM NW, SMOKE TO SE",
+   "detail": "Model wind at 2026-12-16 14:15 local: 6.7 mph from the NW (325 deg), gusts 11.4 mph, humidity 57%. Smoke and fire spread push toward the SE: that side is the exposure. Next 6 h: gusts up to 9.6 mph; direction shifts by 45 deg or more. Forecast model, not a station reading.",
    "anchor": {
     "kind": "ground",
-    "bearingDeg": 152,
+    "bearingDeg": 145,
     "distanceM": 30
    },
    "claim": "verified",
@@ -1401,21 +1401,21 @@
     {
      "source": "Open-Meteo",
      "datasetId": "open-meteo",
-     "recordId": "2026-12-15T19:15",
+     "recordId": "2026-12-16T14:15",
      "url": "https://api.open-meteo.com/v1/forecast?latitude=37.7696&longitude=-122.4296&current=wind_speed_10m,wind_direction_10m,wind_gusts_10m&wind_speed_unit=mph",
-     "asOf": "2026-12-15",
+     "asOf": "2026-12-16",
      "rule": "model forecast at the centroid; anchor points downwind"
     }
    ],
    "stale": false
   },
   {
-   "id": "wind-nws-ce0011",
+   "id": "wind-nws-450011",
    "layer": "wind",
    "origin": "public",
    "severity": "caution",
-   "label": "BEACH HAZARDS STATEMENT",
-   "detail": "Beach Hazards Statement issued December 15 at 2:13PM PST until December 17 at 6:00AM PST by NWS San Francisco CA",
+   "label": "HIGH SURF ADVISORY",
+   "detail": "High Surf Advisory issued December 15 at 9:14PM PST until December 20 at 12:00AM PST by NWS San Francisco CA",
    "anchor": {
     "kind": "ground",
     "bearingDeg": 0,
@@ -1426,8 +1426,8 @@
     {
      "source": "National Weather Service",
      "datasetId": "nws",
-     "recordId": "urn:oid:2.49.0.1.840.0.913b2fae6ba170c17a7bdb34dbabe8e06713acce.001.1",
-     "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.913b2fae6ba170c17a7bdb34dbabe8e06713acce.001.1",
+     "recordId": "urn:oid:2.49.0.1.840.0.67df81c5b31fb24e38af030bae987d7ac636ac45.001.1",
+     "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.67df81c5b31fb24e38af030bae987d7ac636ac45.001.1",
      "asOf": "2026-12-15",
      "rule": "alert polygon contains point"
     }
@@ -1435,26 +1435,26 @@
    "stale": false
   },
   {
-   "id": "aerial-osm-entrance-4915914627",
-   "layer": "aerial",
+   "id": "wind-nws-450012",
+   "layer": "wind",
    "origin": "public",
-   "severity": "info",
-   "label": "ENTRANCE (MAIN) 5 M",
-   "detail": "OpenStreetMap volunteers mapped a main entrance here; not an official record, verify on arrival.",
+   "severity": "caution",
+   "label": "BEACH HAZARDS STATEMENT",
+   "detail": "Beach Hazards Statement issued December 15 at 9:14PM PST until December 17 at 6:00AM PST by NWS San Francisco CA",
    "anchor": {
     "kind": "ground",
-    "bearingDeg": 71,
-    "distanceM": 5
+    "bearingDeg": 0,
+    "distanceM": 0
    },
    "claim": "verified",
    "evidence": [
     {
-     "source": "© OpenStreetMap contributors",
-     "datasetId": "osm",
-     "recordId": "4915914627",
-     "url": "https://www.openstreetmap.org/node/4915914627",
-     "asOf": "2026-10-22",
-     "rule": "OSM node within 40 m"
+     "source": "National Weather Service",
+     "datasetId": "nws",
+     "recordId": "urn:oid:2.49.0.1.840.0.67df81c5b31fb24e38af030bae987d7ac636ac45.001.2",
+     "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.67df81c5b31fb24e38af030bae987d7ac636ac45.001.2",
+     "asOf": "2026-12-15",
+     "rule": "alert polygon contains point"
     }
    ],
    "stale": false
@@ -1515,7 +1515,7 @@
    "origin": "public",
    "severity": "info",
    "label": "AIR QUALITY AQI 63",
-   "detail": "Open-Meteo US AQI 63, PM2.5 27.8 ug/m3 at 2026-12-16T03:00.",
+   "detail": "Open-Meteo US AQI 63, PM2.5 12.1 ug/m3 at 2026-12-16T22:00.",
    "anchor": {
     "kind": "ground",
     "bearingDeg": 0,
@@ -1526,7 +1526,7 @@
     {
      "source": "Open-Meteo",
      "datasetId": "open-meteo-aq",
-     "recordId": "2026-12-16T03:00",
+     "recordId": "2026-12-16T22:00",
      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=37.7696&longitude=-122.4296&current=us_aqi",
      "asOf": "2026-12-16",
      "rule": "model at the centroid"
@@ -1539,8 +1539,8 @@
    "layer": "calls",
    "origin": "public",
    "severity": "info",
-   "label": "302 SFFD CALLS NEAR BLOCK, 12 MO",
-   "detail": "302 dispatched incidents within 120 m in the last 12 months (Medical Incident 238, Alarms 32, Outside Fire 12); structure fire / smoke calls: 2. Data is about 8 hours behind.",
+   "label": "304 SFFD CALLS NEAR BLOCK, 12 MO",
+   "detail": "304 dispatched incidents within 120 m in the last 12 months (Medical Incident 239, Alarms 32, Outside Fire 12); structure fire / smoke calls: 2. Data is about 8 hours behind.",
    "anchor": {
     "kind": "ground",
     "bearingDeg": 0,
@@ -1551,25 +1551,25 @@
     {
      "source": "DataSF SFFD Calls for Service",
      "datasetId": "nuek-vuh3",
+     "recordId": "263491200",
+     "url": "https://data.sf.gov/resource/nuek-vuh3.json?call_number=263491200",
+     "asOf": "2026-12-15",
+     "rule": "within 120 m, distinct incident_number"
+    },
+    {
+     "source": "DataSF SFFD Calls for Service",
+     "datasetId": "nuek-vuh3",
+     "recordId": "263491105",
+     "url": "https://data.sf.gov/resource/nuek-vuh3.json?call_number=263491105",
+     "asOf": "2026-12-15",
+     "rule": "within 120 m, distinct incident_number"
+    },
+    {
+     "source": "DataSF SFFD Calls for Service",
+     "datasetId": "nuek-vuh3",
      "recordId": "263472777",
      "url": "https://data.sf.gov/resource/nuek-vuh3.json?call_number=263472777",
      "asOf": "2026-12-13",
-     "rule": "within 120 m, distinct incident_number"
-    },
-    {
-     "source": "DataSF SFFD Calls for Service",
-     "datasetId": "nuek-vuh3",
-     "recordId": "263463639",
-     "url": "https://data.sf.gov/resource/nuek-vuh3.json?call_number=263463639",
-     "asOf": "2026-12-12",
-     "rule": "within 120 m, distinct incident_number"
-    },
-    {
-     "source": "DataSF SFFD Calls for Service",
-     "datasetId": "nuek-vuh3",
-     "recordId": "263452161",
-     "url": "https://data.sf.gov/resource/nuek-vuh3.json?call_number=263452161",
-     "asOf": "2026-12-11",
      "rule": "within 120 m, distinct incident_number"
     }
    ],
@@ -1599,31 +1599,6 @@
     }
    ],
    "stale": true
-  },
-  {
-   "id": "hazmat-epa-frs",
-   "layer": "hazmat",
-   "origin": "public",
-   "severity": "info",
-   "label": "16 EPA-REGISTERED FACILITIES <160 M",
-   "detail": "16 facilities in EPA's Facility Registry within 0.1 mile (mostly small waste generators); none is a confirmed hazmat store.",
-   "anchor": {
-    "kind": "ground",
-    "bearingDeg": 0,
-    "distanceM": 0
-   },
-   "claim": "verified",
-   "evidence": [
-    {
-     "source": "EPA Facility Registry Service",
-     "datasetId": "epa-frs",
-     "recordId": "110070659089",
-     "url": "https://frs-public.epa.gov/ords/frs_public2/fii_query_detail.disp_program_facility?p_registry_id=110070659089",
-     "asOf": "2026-10-22",
-     "rule": "within 0.1 mi"
-    }
-   ],
-   "stale": false
   },
   {
    "id": "hazmat-ev",
@@ -2129,6 +2104,56 @@
     }
    ],
    "stale": true
+  },
+  {
+   "id": "aerial-osm-entrance-4915914627",
+   "layer": "aerial",
+   "origin": "public",
+   "severity": "info",
+   "label": "ENTRANCE (MAIN) 5 M",
+   "detail": "OpenStreetMap volunteers mapped a main entrance here; not an official record, verify on arrival.",
+   "anchor": {
+    "kind": "ground",
+    "bearingDeg": 71,
+    "distanceM": 5
+   },
+   "claim": "verified",
+   "evidence": [
+    {
+     "source": "© OpenStreetMap contributors",
+     "datasetId": "osm",
+     "recordId": "4915914627",
+     "url": "https://www.openstreetmap.org/node/4915914627",
+     "asOf": "2026-10-22",
+     "rule": "OSM node within 40 m"
+    }
+   ],
+   "stale": false
+  },
+  {
+   "id": "hazmat-epa-frs",
+   "layer": "hazmat",
+   "origin": "public",
+   "severity": "info",
+   "label": "16 EPA-REGISTERED FACILITIES <160 M",
+   "detail": "16 facilities in EPA's Facility Registry within 0.1 mile (mostly small waste generators); none is a confirmed hazmat store.",
+   "anchor": {
+    "kind": "ground",
+    "bearingDeg": 0,
+    "distanceM": 0
+   },
+   "claim": "verified",
+   "evidence": [
+    {
+     "source": "EPA Facility Registry Service",
+     "datasetId": "epa-frs",
+     "recordId": "110070659089",
+     "url": "https://frs-public.epa.gov/ords/frs_public2/fii_query_detail.disp_program_facility?p_registry_id=110070659089",
+     "asOf": "2026-10-22",
+     "rule": "within 0.1 mi"
+    }
+   ],
+   "stale": false
   }
  ],
  "conflicts": [
@@ -2156,7 +2181,7 @@
   {
    "layer": "assessor",
    "status": "ok",
-   "ms": 241,
+   "ms": 370,
    "datasetId": "wv5m-vpq2",
    "source": "Assessor secured property tax roll",
    "records": 3,
@@ -2167,7 +2192,7 @@
   {
    "layer": "footprint",
    "status": "ok",
-   "ms": 232,
+   "ms": 409,
    "datasetId": "ynuv-fyni",
    "source": "Building footprints + 2010 LiDAR heights",
    "records": 1,
@@ -2178,7 +2203,7 @@
   {
    "layer": "landuse",
    "status": "ok",
-   "ms": 298,
+   "ms": 1328,
    "datasetId": "c5ge-t6pj",
    "source": "Land use (residential units by parcel)",
    "records": 1,
@@ -2189,7 +2214,7 @@
   {
    "layer": "historic",
    "status": "ok",
-   "ms": 203,
+   "ms": 367,
    "datasetId": "3tsw-4idn",
    "source": "Historic resource status by parcel",
    "records": 1,
@@ -2200,7 +2225,7 @@
   {
    "layer": "energy",
    "status": "ok",
-   "ms": 1319,
+   "ms": 1100,
    "datasetId": "96ck-qcfe",
    "source": "Existing buildings energy performance",
    "records": 3,
@@ -2211,7 +2236,7 @@
   {
    "layer": "tall_building",
    "status": "no_records",
-   "ms": 341,
+   "ms": 482,
    "datasetId": "5kya-mfst",
    "source": "Tall building inventory",
    "records": 0,
@@ -2221,19 +2246,19 @@
   },
   {
    "layer": "rentboard",
-   "status": "fetch_failed",
-   "ms": 40146,
+   "status": "ok",
+   "ms": 745,
    "datasetId": "gdc7-dmcn",
    "source": "Rent Board housing inventory (block level)",
    "records": 300,
    "asOf": "2026-10-15",
    "fetchedAt": "2026-12-16",
-   "lastGoodAt": "2026-12-15"
+   "lastGoodAt": "2026-12-16"
   },
   {
    "layer": "planning",
    "status": "ok",
-   "ms": 250,
+   "ms": 1791,
    "datasetId": "y673-d69b",
    "source": "Planning Department records for the parcel",
    "records": 9,
@@ -2244,7 +2269,7 @@
   {
    "layer": "zoning_height",
    "status": "ok",
-   "ms": 289,
+   "ms": 410,
    "datasetId": "h9wh-cg3m",
    "source": "Zoning height and bulk district",
    "records": 1,
@@ -2255,7 +2280,7 @@
   {
    "layer": "permits",
    "status": "ok",
-   "ms": 349,
+   "ms": 2629,
    "datasetId": "i98e-djp9",
    "source": "DBI building permits (legacy)",
    "records": 64,
@@ -2266,7 +2291,7 @@
   {
    "layer": "permitsf",
    "status": "ok",
-   "ms": 205,
+   "ms": 373,
    "datasetId": "tyz3-vt28",
    "source": "PermitSF permits (new system)",
    "records": 3,
@@ -2277,7 +2302,7 @@
   {
    "layer": "electrical",
    "status": "ok",
-   "ms": 395,
+   "ms": 463,
    "datasetId": "ftty-kx6y",
    "source": "Electrical permits",
    "records": 46,
@@ -2288,7 +2313,7 @@
   {
    "layer": "plumbing",
    "status": "ok",
-   "ms": 362,
+   "ms": 443,
    "datasetId": "a6aw-rudh",
    "source": "Plumbing permits",
    "records": 45,
@@ -2299,7 +2324,7 @@
   {
    "layer": "boiler",
    "status": "ok",
-   "ms": 1319,
+   "ms": 1584,
    "datasetId": "5dp4-gtxk",
    "source": "Boiler permits",
    "records": 61,
@@ -2310,7 +2335,7 @@
   {
    "layer": "sec604",
    "status": "ok",
-   "ms": 254,
+   "ms": 1039,
    "datasetId": "75h8-2zhw",
    "source": "Section 604 elevated elements affidavits",
    "records": 1,
@@ -2321,7 +2346,7 @@
   {
    "layer": "building_inspections",
    "status": "ok",
-   "ms": 411,
+   "ms": 913,
    "datasetId": "vckc-dh2h",
    "source": "DBI building inspections",
    "records": 68,
@@ -2332,7 +2357,7 @@
   {
    "layer": "dbi_complaints",
    "status": "ok",
-   "ms": 289,
+   "ms": 554,
    "datasetId": "gm2e-bten",
    "source": "DBI complaints (all divisions)",
    "records": 72,
@@ -2343,7 +2368,7 @@
   {
    "layer": "dbi_nov",
    "status": "ok",
-   "ms": 355,
+   "ms": 739,
    "datasetId": "nbtm-fbw5",
    "source": "DBI notices of violation",
    "records": 159,
@@ -2354,7 +2379,7 @@
   {
    "layer": "softstory_padded",
    "status": "ok",
-   "ms": 220,
+   "ms": 424,
    "datasetId": "beah-shgi",
    "source": "Soft-story program list (padded lot)",
    "records": 1,
@@ -2365,7 +2390,7 @@
   {
    "layer": "fire_incidents",
    "status": "ok",
-   "ms": 253,
+   "ms": 491,
    "datasetId": "wr8u-xric",
    "source": "SFFD fire incidents",
    "records": 31,
@@ -2376,7 +2401,7 @@
   {
    "layer": "fire_violations",
    "status": "ok",
-   "ms": 413,
+   "ms": 399,
    "datasetId": "4zuq-2cbe",
    "source": "SFFD fire code violations",
    "records": 10,
@@ -2387,7 +2412,7 @@
   {
    "layer": "fire_inspections",
    "status": "ok",
-   "ms": 301,
+   "ms": 449,
    "datasetId": "wb4c-6hwj",
    "source": "SFFD fire inspections",
    "records": 38,
@@ -2397,8 +2422,8 @@
   },
   {
    "layer": "fire_permits",
-   "status": "no_records",
-   "ms": 194,
+   "status": "fetch_failed",
+   "ms": 40215,
    "datasetId": "893e-xam6",
    "source": "SFFD fire permits (ESS, tanks, hazmat, ERRCS)",
    "records": 0,
@@ -2409,7 +2434,7 @@
   {
    "layer": "fire_complaints",
    "status": "ok",
-   "ms": 214,
+   "ms": 595,
    "datasetId": "2wsq-7wmv",
    "source": "SFFD fire safety complaints",
    "records": 14,
@@ -2420,10 +2445,10 @@
   {
    "layer": "fire_calls",
    "status": "ok",
-   "ms": 828,
+   "ms": 1828,
    "datasetId": "nuek-vuh3",
    "source": "SFFD/EMS dispatched calls near the block",
-   "records": 555,
+   "records": 558,
    "asOf": "2026-10-21",
    "fetchedAt": "2026-12-16",
    "lastGoodAt": "2026-12-16"
@@ -2431,7 +2456,7 @@
   {
    "layer": "burn_1906",
    "status": "no_records",
-   "ms": 202,
+   "ms": 624,
    "datasetId": "ff3a-iqhv",
    "source": "Area burned after the 1906 earthquake",
    "records": 0,
@@ -2442,7 +2467,7 @@
   {
    "layer": "liquefaction",
    "status": "no_records",
-   "ms": 232,
+   "ms": 1882,
    "datasetId": "i4t7-35u3",
    "source": "Soil liquefaction hazard zone",
    "records": 0,
@@ -2453,7 +2478,7 @@
   {
    "layer": "schools",
    "status": "no_records",
-   "ms": 175,
+   "ms": 403,
    "datasetId": "7e7j-59qk",
    "source": "Schools within 150 m",
    "records": 0,
@@ -2464,7 +2489,7 @@
   {
    "layer": "storm_inlets",
    "status": "ok",
-   "ms": 235,
+   "ms": 604,
    "datasetId": "jtgq-b7c5",
    "source": "Storm drain inlets within 60 m (runoff path)",
    "records": 6,
@@ -2475,7 +2500,7 @@
   {
    "layer": "entertainment",
    "status": "no_records",
-   "ms": 194,
+   "ms": 464,
    "datasetId": "86e8-rfem",
    "source": "Places of entertainment within 60 m",
    "records": 0,
@@ -2486,7 +2511,7 @@
   {
    "layer": "businesses",
    "status": "ok",
-   "ms": 194,
+   "ms": 523,
    "datasetId": "g8m3-pdis",
    "source": "Registered businesses at the address (counts/types only)",
    "records": 8,
@@ -2497,7 +2522,7 @@
   {
    "layer": "police_calls",
    "status": "ok",
-   "ms": 193,
+   "ms": 374,
    "datasetId": "gnap-fj3t",
    "source": "SFPD calls near the corner (count only)",
    "records": 1,
@@ -2508,7 +2533,7 @@
   {
    "layer": "esf4_stations",
    "status": "ok",
-   "ms": 117,
+   "ms": 256,
    "datasetId": "Firefighting_ESF_4/0",
    "source": "SF DEM fire stations",
    "records": 13,
@@ -2519,7 +2544,7 @@
   {
    "layer": "esf4_cisterns",
    "status": "ok",
-   "ms": 141,
+   "ms": 255,
    "datasetId": "Firefighting_ESF_4/2",
    "source": "SF DEM cisterns",
    "records": 4,
@@ -2530,7 +2555,7 @@
   {
    "layer": "esf4_hydrants_hp",
    "status": "ok",
-   "ms": 115,
+   "ms": 180,
    "datasetId": "Firefighting_ESF_4/3",
    "source": "SF DEM AWSS high-pressure hydrants",
    "records": 4,
@@ -2541,7 +2566,7 @@
   {
    "layer": "esf4_hydrants_lp",
    "status": "ok",
-   "ms": 364,
+   "ms": 188,
    "datasetId": "Firefighting_ESF_4/4",
    "source": "SF DEM low-pressure hydrants",
    "records": 10,
@@ -2552,7 +2577,7 @@
   {
    "layer": "esf4_callboxes",
    "status": "ok",
-   "ms": 109,
+   "ms": 498,
    "datasetId": "Firefighting_ESF_4/1",
    "source": "SF DEM fire alarm call boxes",
    "records": 4,
@@ -2563,7 +2588,7 @@
   {
    "layer": "esf4_first_run",
    "status": "ok",
-   "ms": 593,
+   "ms": 1280,
    "datasetId": "Firefighting_ESF_4/9",
    "source": "First-run station boundary",
    "records": 1,
@@ -2574,7 +2599,7 @@
   {
    "layer": "esf4_battalion",
    "status": "ok",
-   "ms": 97,
+   "ms": 229,
    "datasetId": "Firefighting_ESF_4/6",
    "source": "Fire battalion",
    "records": 1,
@@ -2585,7 +2610,7 @@
   {
    "layer": "trolley_wires",
    "status": "ok",
-   "ms": 178,
+   "ms": 809,
    "datasetId": "Public Works Emergency Response Layers/5",
    "source": "Muni overhead trolley wires",
    "records": 2,
@@ -2596,7 +2621,7 @@
   {
    "layer": "subsidewalk_yes",
    "status": "no_records",
-   "ms": 182,
+   "ms": 380,
    "datasetId": "ClaritiMapLayers2_WFL1/61",
    "source": "Sub-sidewalk basements (confirmed)",
    "records": 0,
@@ -2607,7 +2632,7 @@
   {
    "layer": "subsidewalk_maybe",
    "status": "no_records",
-   "ms": 170,
+   "ms": 939,
    "datasetId": "ClaritiMapLayers2_WFL1/60",
    "source": "Sub-sidewalk basements (maybe)",
    "records": 0,
@@ -2618,7 +2643,7 @@
   {
    "layer": "dpw_trees",
    "status": "ok",
-   "ms": 315,
+   "ms": 528,
    "datasetId": "ClaritiMapLayers2_WFL1/57",
    "source": "DPW-maintained street trees",
    "records": 11,
@@ -2629,7 +2654,7 @@
   {
    "layer": "undergrounded",
    "status": "ok",
-   "ms": 268,
+   "ms": 764,
    "datasetId": "ClaritiMapLayers2_WFL1/63",
    "source": "Undergrounded streets (no overhead utility wires)",
    "records": 2,
@@ -2640,7 +2665,7 @@
   {
    "layer": "sro_city",
    "status": "no_records",
-   "ms": 199,
+   "ms": 713,
    "datasetId": "City_Funded_or_Operated_SROs_List_/0",
    "source": "City SRO list (elevator flag)",
    "records": 0,
@@ -2651,7 +2676,7 @@
   {
    "layer": "sro_cmtl",
    "status": "no_records",
-   "ms": 177,
+   "ms": 727,
    "datasetId": "CMTL_SROs/0",
    "source": "SRO unit counts (2016)",
    "records": 0,
@@ -2662,7 +2687,7 @@
   {
    "layer": "sro_all",
    "status": "no_records",
-   "ms": 192,
+   "ms": 1330,
    "datasetId": "all_sro_point_wEHD/0",
    "source": "All SROs (2020)",
    "records": 0,
@@ -2673,7 +2698,7 @@
   {
    "layer": "adult_residential",
    "status": "ok",
-   "ms": 239,
+   "ms": 857,
    "datasetId": "Mass_Care_Housing_Human_Services_ESF_6/2",
    "source": "Adult residential facilities nearby",
    "records": 2,
@@ -2684,7 +2709,7 @@
   {
    "layer": "rcfe",
    "status": "no_records",
-   "ms": 151,
+   "ms": 655,
    "datasetId": "Mass_Care_Housing_Human_Services_ESF_6/5",
    "source": "Residential care for the elderly nearby",
    "records": 0,
@@ -2695,7 +2720,7 @@
   {
    "layer": "daycare24",
    "status": "ok",
-   "ms": 214,
+   "ms": 706,
    "datasetId": "Mass_Care_Housing_Human_Services_ESF_6/3",
    "source": "24-hour day care nearby",
    "records": 1,
@@ -2706,7 +2731,7 @@
   {
    "layer": "schools_esf6",
    "status": "ok",
-   "ms": 219,
+   "ms": 544,
    "datasetId": "Mass_Care_Housing_Human_Services_ESF_6/1",
    "source": "Schools (ESF-6) nearby",
    "records": 2,
@@ -2717,7 +2742,7 @@
   {
    "layer": "hazmat_active",
    "status": "no_records",
-   "ms": 332,
+   "ms": 997,
    "datasetId": "Oil_and_Hazards_ESF_10/1",
    "source": "Active hazmat facilities",
    "records": 0,
@@ -2728,7 +2753,7 @@
   {
    "layer": "contaminated_land",
    "status": "no_records",
-   "ms": 172,
+   "ms": 901,
    "datasetId": "Oil_and_Hazards_ESF_10/0",
    "source": "Contaminated land cleanups",
    "records": 0,
@@ -2739,7 +2764,7 @@
   {
    "layer": "gas_stations",
    "status": "no_records",
-   "ms": 415,
+   "ms": 2066,
    "datasetId": "Logistics_and_Fuel_ESF_7/0",
    "source": "Gas stations nearby",
    "records": 0,
@@ -2750,7 +2775,7 @@
   {
    "layer": "generators",
    "status": "no_records",
-   "ms": 137,
+   "ms": 1074,
    "datasetId": "Water_and_Utilities_ESF_12/0",
    "source": "Registered generators nearby",
    "records": 0,
@@ -2761,7 +2786,7 @@
   {
    "layer": "substations",
    "status": "no_records",
-   "ms": 194,
+   "ms": 756,
    "datasetId": "Water_and_Utilities_ESF_12/4",
    "source": "Electrical substations nearby",
    "records": 0,
@@ -2772,7 +2797,7 @@
   {
    "layer": "gas_pipeline",
    "status": "no_records",
-   "ms": 120,
+   "ms": 541,
    "datasetId": "Water_and_Utilities_ESF_12/5",
    "source": "Natural gas pipelines (national scale)",
    "records": 0,
@@ -2783,7 +2808,7 @@
   {
    "layer": "medical",
    "status": "no_records",
-   "ms": 248,
+   "ms": 1024,
    "datasetId": "Health_and_Medical_ESF_8/0",
    "source": "Medical facilities nearby",
    "records": 0,
@@ -2794,7 +2819,7 @@
   {
    "layer": "hospitals",
    "status": "ok",
-   "ms": 219,
+   "ms": 604,
    "datasetId": "SF_HOSPITALS/0",
    "source": "Hospitals within 3 km",
    "records": 12,
@@ -2805,7 +2830,7 @@
   {
    "layer": "helipads",
    "status": "no_records",
-   "ms": 116,
+   "ms": 1162,
    "datasetId": "Transportation_ESF_1/7",
    "source": "Hospital helipads within 3 km",
    "records": 0,
@@ -2816,7 +2841,7 @@
   {
    "layer": "priority_routes",
    "status": "no_records",
-   "ms": 131,
+   "ms": 1018,
    "datasetId": "Transportation_ESF_1/10",
    "source": "Priority (emergency) routes",
    "records": 0,
@@ -2827,7 +2852,7 @@
   {
    "layer": "traffic_cams",
    "status": "no_records",
-   "ms": 116,
+   "ms": 732,
    "datasetId": "Transportation_ESF_1/9",
    "source": "Caltrans traffic cameras within 1.5 km",
    "records": 0,
@@ -2838,7 +2863,7 @@
   {
    "layer": "muni_metro",
    "status": "ok",
-   "ms": 158,
+   "ms": 939,
    "datasetId": "Transportation_ESF_1/4",
    "source": "Muni Metro light rail lines nearby",
    "records": 2,
@@ -2849,7 +2874,7 @@
   {
    "layer": "softstory_esf3",
    "status": "ok",
-   "ms": 205,
+   "ms": 768,
    "datasetId": "Public_Works_and_Engineering_ESF_3/3",
    "source": "Soft-story parcels nearby (exposures)",
    "records": 3,
@@ -2860,7 +2885,7 @@
   {
    "layer": "ev_chargers",
    "status": "ok",
-   "ms": 181,
+   "ms": 927,
    "datasetId": "SF_EV_CHARGERS/0",
    "source": "EV chargers nearby",
    "records": 1,
@@ -2871,7 +2896,7 @@
   {
    "layer": "ev_chargeup",
    "status": "ok",
-   "ms": 579,
+   "ms": 1653,
    "datasetId": "ChargeUp_SF_(view)/0",
    "source": "ChargeUp SF curbside chargers",
    "records": 1,
@@ -2882,7 +2907,7 @@
   {
    "layer": "installed_solar",
    "status": "no_records",
-   "ms": 164,
+   "ms": 739,
    "datasetId": "Installed _Solar/0",
    "source": "Installed solar (city layer)",
    "records": 0,
@@ -2893,7 +2918,7 @@
   {
    "layer": "solar_potential",
    "status": "no_records",
-   "ms": 207,
+   "ms": 814,
    "datasetId": "Solar_Potential/0",
    "source": "Rooftop solar potential",
    "records": 0,
@@ -2904,7 +2929,7 @@
   {
    "layer": "cooking_fires",
    "status": "no_records",
-   "ms": 398,
+   "ms": 1123,
    "datasetId": "cooking_fires_19/0",
    "source": "Cooking fire locations (city analysis)",
    "records": 0,
@@ -2915,7 +2940,7 @@
   {
    "layer": "hz_tsunami",
    "status": "no_records",
-   "ms": 348,
+   "ms": 762,
    "datasetId": "Explore_Hazards_WFL1/9",
    "source": "Tsunami inundation zone",
    "records": 0,
@@ -2926,7 +2951,7 @@
   {
    "layer": "hz_landslide",
    "status": "ok",
-   "ms": 2528,
+   "ms": 3451,
    "datasetId": "Explore_Hazards_WFL1/11",
    "source": "Landslide hazard zone",
    "records": 1,
@@ -2937,7 +2962,7 @@
   {
    "layer": "hz_san_andreas",
    "status": "ok",
-   "ms": 1407,
+   "ms": 1881,
    "datasetId": "Explore_Hazards_WFL1/10",
    "source": "San Andreas M7.8 shaking scenario",
    "records": 1,
@@ -2948,7 +2973,7 @@
   {
    "layer": "hz_hayward",
    "status": "ok",
-   "ms": 1334,
+   "ms": 1772,
    "datasetId": "Explore_Hazards_WFL1/12",
    "source": "Hayward M7.0 shaking scenario",
    "records": 1,
@@ -2959,7 +2984,7 @@
   {
    "layer": "hz_liquefaction",
    "status": "no_records",
-   "ms": 1795,
+   "ms": 2505,
    "datasetId": "Explore_Hazards_WFL1/13",
    "source": "Soil liquefaction hazard (Explore Hazards)",
    "records": 0,
@@ -2970,7 +2995,7 @@
   {
    "layer": "hz_flood",
    "status": "no_records",
-   "ms": 622,
+   "ms": 883,
    "datasetId": "Explore_Hazards_WFL1/4",
    "source": "100-year storm flood risk",
    "records": 0,
@@ -2981,7 +3006,7 @@
   {
    "layer": "hz_heat",
    "status": "ok",
-   "ms": 1180,
+   "ms": 1864,
    "datasetId": "Explore_Hazards_WFL1/2",
    "source": "Heat vulnerability index",
    "records": 1,
@@ -2992,7 +3017,7 @@
   {
    "layer": "hz_air",
    "status": "ok",
-   "ms": 1214,
+   "ms": 1345,
    "datasetId": "Explore_Hazards_WFL1/0",
    "source": "Air pollutant exposure zone",
    "records": 1,
@@ -3003,7 +3028,7 @@
   {
    "layer": "hz_wildfire",
    "status": "ok",
-   "ms": 1078,
+   "ms": 267,
    "datasetId": "Wildfire_Hazard_2025/0",
    "source": "Wildfire hazard 2025",
    "records": 1,
@@ -3014,7 +3039,7 @@
   {
    "layer": "hz_reservoir",
    "status": "no_records",
-   "ms": 2345,
+   "ms": 2764,
    "datasetId": "Explore_Hazards_WFL1/8",
    "source": "Reservoir inundation hazard",
    "records": 0,
@@ -3025,7 +3050,7 @@
   {
    "layer": "weather",
    "status": "ok",
-   "ms": 117,
+   "ms": 75,
    "datasetId": "open-meteo",
    "source": "Open-Meteo current conditions",
    "records": 1,
@@ -3036,7 +3061,7 @@
   {
    "layer": "air_quality",
    "status": "ok",
-   "ms": 416,
+   "ms": 644,
    "datasetId": "open-meteo-aq",
    "source": "Open-Meteo air quality",
    "records": 1,
@@ -3047,10 +3072,10 @@
   {
    "layer": "nws_alerts",
    "status": "ok",
-   "ms": 584,
+   "ms": 1134,
    "datasetId": "nws",
    "source": "NWS active alerts at the point",
-   "records": 1,
+   "records": 2,
    "asOf": "2026-12-16",
    "fetchedAt": "2026-12-16",
    "lastGoodAt": "2026-12-16"
@@ -3058,7 +3083,7 @@
   {
    "layer": "earthquakes",
    "status": "ok",
-   "ms": 294,
+   "ms": 164,
    "datasetId": "usgs",
    "source": "USGS earthquakes M2+ within 50 km, last 7 days",
    "records": 3,
@@ -3068,8 +3093,8 @@
   },
   {
    "layer": "epa_frs",
-   "status": "ok",
-   "ms": 3832,
+   "status": "fetch_failed",
+   "ms": 180,
    "datasetId": "epa-frs",
    "source": "EPA FRS regulated facilities within 0.1 mi",
    "records": 16,
@@ -3080,7 +3105,7 @@
   {
    "layer": "wikipedia",
    "status": "ok",
-   "ms": 840,
+   "ms": 323,
    "datasetId": "wikipedia",
    "source": "Wikipedia articles within 300 m",
    "records": 8,
@@ -3090,19 +3115,19 @@
   },
   {
    "layer": "sanborn",
-   "status": "fetch_failed",
-   "ms": 38985,
+   "status": "no_records",
+   "ms": 218,
    "datasetId": "loc-sanborn",
    "source": "Library of Congress Sanborn fire insurance maps, San Francisco",
-   "records": 40,
-   "asOf": "2026-12-13",
+   "records": 0,
+   "asOf": "2026-12-16",
    "fetchedAt": "2026-12-16",
-   "lastGoodAt": "2026-12-13"
+   "lastGoodAt": "2026-12-16"
   },
   {
    "layer": "osm",
-   "status": "ok",
-   "ms": 35198,
+   "status": "fetch_failed",
+   "ms": 849,
    "datasetId": "osm-overpass",
    "source": "OpenStreetMap building, entrances and access tags",
    "records": 52,
@@ -3966,14 +3991,6 @@
      "recordId": "PP20211020008"
     },
     {
-     "unit": "418",
-     "kind": "Kitchen / food space · Restroom work · Tenant remodel",
-     "date": "2020-12-06",
-     "open": false,
-     "datasetId": "a6aw-rudh",
-     "recordId": "PW20201206892"
-    },
-    {
      "unit": "409",
      "kind": "Permitted work",
      "date": "2020-12-06",
@@ -3982,12 +3999,12 @@
      "recordId": "PW20201206891"
     },
     {
-     "unit": "409",
-     "kind": "Permitted work",
-     "date": "2020-11-10",
+     "unit": "418",
+     "kind": "Kitchen / food space · Restroom work · Tenant remodel",
+     "date": "2020-12-06",
      "open": false,
-     "datasetId": "ftty-kx6y",
-     "recordId": "EW202011101582"
+     "datasetId": "a6aw-rudh",
+     "recordId": "PW20201206892"
     },
     {
      "unit": "418",
@@ -3996,6 +4013,14 @@
      "open": false,
      "datasetId": "ftty-kx6y",
      "recordId": "EW202011101587"
+    },
+    {
+     "unit": "409",
+     "kind": "Permitted work",
+     "date": "2020-11-10",
+     "open": false,
+     "datasetId": "ftty-kx6y",
+     "recordId": "EW202011101582"
     },
     {
      "unit": "409",
@@ -4345,30 +4370,30 @@
     "method": "spatial",
     "key": "within 120 m (block-level points)",
     "confidence": "low",
-    "records": 555,
-    "example": "CHURCH ST/DUBOCE AVE"
+    "records": 558,
+    "example": "DUBOCE AVE/FILLMORE ST"
    }
   ]
  },
- "fetchedAt": "2026-12-16T03:19:45+0000",
+ "fetchedAt": "2026-12-16T22:26:20+0000",
  "meta": {
   "footprintAsOf": "2023-09-11",
   "heightSource": "2010 LiDAR (hgt_median_m)",
   "footprintAreaM2": 1790,
   "sourcesQueried": 89,
-  "sourcesWithRecords": 56,
-  "fetchWallMs": 40844,
+  "sourcesWithRecords": 55,
+  "fetchWallMs": 41012,
   "lotAreaM2": 1978,
   "buildingAreaM2": 5705,
-  "sourcesFailed": 2,
+  "sourcesFailed": 3,
   "refreshIntervalMin": 30,
-  "refreshedAt": "2026-12-16T03:19:45+00:00",
+  "refreshedAt": "2026-12-16T22:26:20+00:00",
   "changesSinceLast": {
    "added": [],
    "removed": [],
    "changed": [
-    "occupancy-floor1-units",
-    "occupancy-floor4-units"
+    "permit-boilers",
+    "calls-12mo"
    ]
   }
  },
