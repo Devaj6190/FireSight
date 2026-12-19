@@ -1,63 +1,5 @@
 [
  {
-  "at": "2026-11-14T20:49:47+00:00",
-  "buildingId": "sf-0874003",
-  "sourcesQueried": 89,
-  "sourcesFailed": 5,
-  "ms": 42265,
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "pinId": "occupancy-floor1-units",
-    "label": "9 UNITS KNOWN ON FLOOR 1"
-   },
-   {
-    "pinId": "occupancy-floor4-units",
-    "label": "9 UNITS KNOWN ON FLOOR 4"
-   }
-  ],
-  "note": "+0 -0 ~2 pins"
- },
- {
-  "at": "2026-11-14T20:49:47+00:00",
-  "buildingId": "sf-1244030",
-  "sourcesQueried": 89,
-  "sourcesFailed": 1,
-  "ms": 41736,
-  "added": [],
-  "removed": [],
-  "changed": [],
-  "note": "+0 -0 ~0 pins"
- },
- {
-  "at": "2026-11-14T20:50:29+00:00",
-  "buildingId": "sf-3703081",
-  "sourcesQueried": 89,
-  "sourcesFailed": 4,
-  "ms": 41291,
-  "added": [],
-  "removed": [],
-  "changed": [],
-  "note": "+0 -0 ~0 pins"
- },
- {
-  "at": "2026-11-14T20:50:29+00:00",
-  "buildingId": "sf-3722080",
-  "sourcesQueried": 89,
-  "sourcesFailed": 1,
-  "ms": 20780,
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "pinId": "aerial-undergrounded",
-    "label": "MINNA ST: UTILITIES UNDERGROUNDED"
-   }
-  ],
-  "note": "+0 -0 ~1 pins"
- },
- {
   "at": "2026-11-15T00:32:04+00:00",
   "buildingId": "sf-0874003",
   "sourcesQueried": 89,
@@ -5508,5 +5450,49 @@
    }
   ],
   "note": "+0 -0 ~1 pins"
+ },
+ {
+  "at": "2026-12-19T22:24:31+00:00",
+  "buildingId": "sf-0874003",
+  "sourcesQueried": 0,
+  "sourcesFailed": 0,
+  "ms": 553,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "error: fetch failed: ml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n    <title>Site Currently Unavailable</title>\n    <link rel=\"stylesheet\" href=\"https://cdn.forge.tylertech.\n"
+ },
+ {
+  "at": "2026-12-19T22:24:31+00:00",
+  "buildingId": "sf-1244030",
+  "sourcesQueried": 0,
+  "sourcesFailed": 0,
+  "ms": 545,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "error: fetch failed: ml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n    <title>Site Currently Unavailable</title>\n    <link rel=\"stylesheet\" href=\"https://cdn.forge.tylertech.\n"
+ },
+ {
+  "at": "2026-12-19T22:24:32+00:00",
+  "buildingId": "sf-3703081",
+  "sourcesQueried": 0,
+  "sourcesFailed": 0,
+  "ms": 1501,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "error: fetch failed: ml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n    <title>Site Currently Unavailable</title>\n    <link rel=\"stylesheet\" href=\"https://cdn.forge.tylertech.\n"
+ },
+ {
+  "at": "2026-12-19T22:24:32+00:00",
+  "buildingId": "sf-3722080",
+  "sourcesQueried": 0,
+  "sourcesFailed": 0,
+  "ms": 40241,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "error: fetch failed: EAS lookup failed: 0 URLError: <urlopen error _ssl.c:994: The handshake operation timed out>\n"
  }
 ]
