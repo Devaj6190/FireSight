@@ -1,69 +1,5 @@
 [
  {
-  "at": "2026-11-17T08:40:52+00:00",
-  "buildingId": "sf-0874003",
-  "sourcesQueried": 89,
-  "sourcesFailed": 1,
-  "ms": 49739,
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "pinId": "occupancy-units",
-    "label": "78 OR 79 UNITS: RECORDS DISAGREE"
-   }
-  ],
-  "note": "+0 -0 ~1 pins"
- },
- {
-  "at": "2026-11-17T08:40:52+00:00",
-  "buildingId": "sf-1244030",
-  "sourcesQueried": 89,
-  "sourcesFailed": 0,
-  "ms": 59581,
-  "added": [],
-  "removed": [],
-  "changed": [],
-  "note": "+0 -0 ~0 pins"
- },
- {
-  "at": "2026-11-17T08:41:42+00:00",
-  "buildingId": "sf-3703081",
-  "sourcesQueried": 89,
-  "sourcesFailed": 1,
-  "ms": 115676,
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "pinId": "occupancy-floor2-units",
-    "label": "4 UNITS KNOWN ON FLOOR 2"
-   }
-  ],
-  "note": "+0 -0 ~1 pins"
- },
- {
-  "at": "2026-11-17T08:41:52+00:00",
-  "buildingId": "sf-3722080",
-  "sourcesQueried": 89,
-  "sourcesFailed": 5,
-  "ms": 202133,
-  "added": [],
-  "removed": [
-   {
-    "pinId": "construction-height",
-    "label": "HEIGHT 114.8 M OR 125.9 M: RECORDS DISAGREE"
-   }
-  ],
-  "changed": [
-   {
-    "pinId": "aerial-undergrounded",
-    "label": "NEW MONTGOMERY ST: UTILITIES UNDERGROUNDED"
-   }
-  ],
-  "note": "+0 -1 ~1 pins"
- },
- {
   "at": "2026-11-17T17:59:12+00:00",
   "buildingId": "sf-0874003",
   "sourcesQueried": 89,
@@ -5526,6 +5462,55 @@
   "sourcesQueried": 89,
   "sourcesFailed": 0,
   "ms": 80752,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "+0 -0 ~0 pins"
+ },
+ {
+  "at": "2026-12-21T22:09:50+00:00",
+  "buildingId": "sf-0874003",
+  "sourcesQueried": 89,
+  "sourcesFailed": 5,
+  "ms": 55000,
+  "added": [
+   {
+    "pinId": "station-station-6",
+    "label": "FIRST DUE: STATION 6, 307 M"
+   }
+  ],
+  "removed": [],
+  "changed": [],
+  "note": "+1 -0 ~0 pins"
+ },
+ {
+  "at": "2026-12-21T22:09:50+00:00",
+  "buildingId": "sf-1244030",
+  "sourcesQueried": 89,
+  "sourcesFailed": 0,
+  "ms": 41603,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "+0 -0 ~0 pins"
+ },
+ {
+  "at": "2026-12-21T22:10:32+00:00",
+  "buildingId": "sf-3703081",
+  "sourcesQueried": 89,
+  "sourcesFailed": 6,
+  "ms": 43930,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "+0 -0 ~0 pins"
+ },
+ {
+  "at": "2026-12-21T22:10:45+00:00",
+  "buildingId": "sf-3722080",
+  "sourcesQueried": 89,
+  "sourcesFailed": 6,
+  "ms": 44346,
   "added": [],
   "removed": [],
   "changed": [],
