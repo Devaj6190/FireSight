@@ -1,64 +1,5 @@
 [
  {
-  "at": "2026-11-20T18:54:55+00:00",
-  "buildingId": "sf-0874003",
-  "sourcesQueried": 89,
-  "sourcesFailed": 7,
-  "ms": 49273,
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "pinId": "occupancy-floor4-units",
-    "label": "10 UNITS KNOWN ON FLOOR 4"
-   }
-  ],
-  "note": "+0 -0 ~1 pins"
- },
- {
-  "at": "2026-11-20T18:54:55+00:00",
-  "buildingId": "sf-1244030",
-  "sourcesQueried": 0,
-  "sourcesFailed": 0,
-  "ms": 42461,
-  "added": [],
-  "removed": [],
-  "changed": [],
-  "note": "error: fetch failed: EAS lookup failed: 0 URLError: <urlopen error _ssl.c:994: The handshake operation timed out>\n"
- },
- {
-  "at": "2026-11-20T18:55:37+00:00",
-  "buildingId": "sf-3703081",
-  "sourcesQueried": 89,
-  "sourcesFailed": 3,
-  "ms": 95509,
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "pinId": "calls-12mo",
-    "label": "474 SFFD CALLS NEAR BLOCK, 12 MO"
-   }
-  ],
-  "note": "+0 -0 ~1 pins"
- },
- {
-  "at": "2026-11-20T18:55:44+00:00",
-  "buildingId": "sf-3722080",
-  "sourcesQueried": 89,
-  "sourcesFailed": 3,
-  "ms": 113173,
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "pinId": "aerial-undergrounded",
-    "label": "NEW MONTGOMERY ST: UTILITIES UNDERGROUNDED"
-   }
-  ],
-  "note": "+0 -0 ~1 pins"
- },
- {
   "at": "2026-11-21T00:30:01+00:00",
   "buildingId": "sf-0874003",
   "sourcesQueried": 89,
@@ -5460,5 +5401,76 @@
   "removed": [],
   "changed": [],
   "note": "+0 -0 ~0 pins"
+ },
+ {
+  "at": "2026-12-24T16:40:30+00:00",
+  "buildingId": "sf-0874003",
+  "sourcesQueried": 89,
+  "sourcesFailed": 4,
+  "ms": 44204,
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "pinId": "permit-boilers",
+    "label": "4 BOILERS IN OPERATION"
+   },
+   {
+    "pinId": "aerial-trees",
+    "label": "5 STREET TREES AT CURB"
+   },
+   {
+    "pinId": "aerial-undergrounded",
+    "label": "DUBOCE AVE: UTILITIES UNDERGROUNDED"
+   }
+  ],
+  "note": "+0 -0 ~3 pins"
+ },
+ {
+  "at": "2026-12-24T16:40:30+00:00",
+  "buildingId": "sf-1244030",
+  "sourcesQueried": 0,
+  "sourcesFailed": 0,
+  "ms": 40419,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "error: fetch failed: EAS lookup failed: 0 TimeoutError: The read operation timed out\n"
+ },
+ {
+  "at": "2026-12-24T16:41:10+00:00",
+  "buildingId": "sf-3703081",
+  "sourcesQueried": 89,
+  "sourcesFailed": 1,
+  "ms": 133761,
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "pinId": "calls-12mo",
+    "label": "476 SFFD CALLS NEAR BLOCK, 12 MO"
+   }
+  ],
+  "note": "+0 -0 ~1 pins"
+ },
+ {
+  "at": "2026-12-24T16:41:14+00:00",
+  "buildingId": "sf-3722080",
+  "sourcesQueried": 89,
+  "sourcesFailed": 2,
+  "ms": 43874,
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "pinId": "aerial-undergrounded",
+    "label": "NEW MONTGOMERY ST: UTILITIES UNDERGROUNDED"
+   },
+   {
+    "pinId": "calls-12mo",
+    "label": "208 SFFD CALLS NEAR BLOCK, 12 MO"
+   }
+  ],
+  "note": "+0 -0 ~2 pins"
  }
 ]
