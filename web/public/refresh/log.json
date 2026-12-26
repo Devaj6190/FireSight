@@ -1,63 +1,5 @@
 [
  {
-  "at": "2026-11-22T22:14:20+00:00",
-  "buildingId": "sf-0874003",
-  "sourcesQueried": 89,
-  "sourcesFailed": 0,
-  "ms": 45047,
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "pinId": "aerial-trees",
-    "label": "5 STREET TREES AT CURB"
-   },
-   {
-    "pinId": "aerial-undergrounded",
-    "label": "DUBOCE AVE: UTILITIES UNDERGROUNDED"
-   }
-  ],
-  "note": "+0 -0 ~2 pins"
- },
- {
-  "at": "2026-11-22T22:14:20+00:00",
-  "buildingId": "sf-1244030",
-  "sourcesQueried": 89,
-  "sourcesFailed": 5,
-  "ms": 49627,
-  "added": [],
-  "removed": [],
-  "changed": [],
-  "note": "+0 -0 ~0 pins"
- },
- {
-  "at": "2026-11-22T22:15:05+00:00",
-  "buildingId": "sf-3703081",
-  "sourcesQueried": 0,
-  "sourcesFailed": 0,
-  "ms": 43257,
-  "added": [],
-  "removed": [],
-  "changed": [],
-  "note": "error: fetch failed: EAS lookup failed: 0 URLError: <urlopen error _ssl.c:994: The handshake operation timed out>\n"
- },
- {
-  "at": "2026-11-22T22:15:10+00:00",
-  "buildingId": "sf-3722080",
-  "sourcesQueried": 89,
-  "sourcesFailed": 2,
-  "ms": 103865,
-  "added": [],
-  "removed": [
-   {
-    "pinId": "construction-height",
-    "label": "HEIGHT 114.8 M OR 125.9 M: RECORDS DISAGREE"
-   }
-  ],
-  "changed": [],
-  "note": "+0 -1 ~0 pins"
- },
- {
   "at": "2026-11-23T02:55:54+00:00",
   "buildingId": "sf-0874003",
   "sourcesQueried": 89,
@@ -5516,5 +5458,64 @@
   "removed": [],
   "changed": [],
   "note": "+0 -0 ~0 pins"
+ },
+ {
+  "at": "2026-12-26T14:33:41+00:00",
+  "buildingId": "sf-0874003",
+  "sourcesQueried": 89,
+  "sourcesFailed": 4,
+  "ms": 44664,
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "pinId": "calls-12mo",
+    "label": "313 SFFD CALLS NEAR BLOCK, 12 MO"
+   }
+  ],
+  "note": "+0 -0 ~1 pins"
+ },
+ {
+  "at": "2026-12-26T14:33:41+00:00",
+  "buildingId": "sf-1244030",
+  "sourcesQueried": 89,
+  "sourcesFailed": 6,
+  "ms": 42069,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "+0 -0 ~0 pins"
+ },
+ {
+  "at": "2026-12-26T14:34:23+00:00",
+  "buildingId": "sf-3703081",
+  "sourcesQueried": 89,
+  "sourcesFailed": 2,
+  "ms": 44343,
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "pinId": "calls-12mo",
+    "label": "482 SFFD CALLS NEAR BLOCK, 12 MO"
+   }
+  ],
+  "note": "+0 -0 ~1 pins"
+ },
+ {
+  "at": "2026-12-26T14:34:26+00:00",
+  "buildingId": "sf-3722080",
+  "sourcesQueried": 89,
+  "sourcesFailed": 0,
+  "ms": 44599,
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "pinId": "calls-12mo",
+    "label": "209 SFFD CALLS NEAR BLOCK, 12 MO"
+   }
+  ],
+  "note": "+0 -0 ~1 pins"
  }
 ]
