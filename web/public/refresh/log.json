@@ -1,59 +1,5 @@
 [
  {
-  "at": "2026-11-30T10:04:21+00:00",
-  "buildingId": "sf-0874003",
-  "sourcesQueried": 89,
-  "sourcesFailed": 4,
-  "ms": 41430,
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "pinId": "occupancy-floor4-units",
-    "label": "9 UNITS KNOWN ON FLOOR 4"
-   }
-  ],
-  "note": "+0 -0 ~1 pins"
- },
- {
-  "at": "2026-11-30T10:04:21+00:00",
-  "buildingId": "sf-1244030",
-  "sourcesQueried": 0,
-  "sourcesFailed": 0,
-  "ms": 40424,
-  "added": [],
-  "removed": [],
-  "changed": [],
-  "note": "error: fetch failed: EAS lookup failed: 0 URLError: <urlopen error _ssl.c:994: The handshake operation timed out>\n"
- },
- {
-  "at": "2026-11-30T10:05:01+00:00",
-  "buildingId": "sf-3703081",
-  "sourcesQueried": 89,
-  "sourcesFailed": 5,
-  "ms": 106970,
-  "added": [],
-  "removed": [],
-  "changed": [],
-  "note": "+0 -0 ~0 pins"
- },
- {
-  "at": "2026-11-30T10:05:02+00:00",
-  "buildingId": "sf-3722080",
-  "sourcesQueried": 89,
-  "sourcesFailed": 5,
-  "ms": 145141,
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "pinId": "aerial-undergrounded",
-    "label": "NEW MONTGOMERY ST: UTILITIES UNDERGROUNDED"
-   }
-  ],
-  "note": "+0 -0 ~1 pins"
- },
- {
   "at": "2026-11-30T23:29:38+00:00",
   "buildingId": "sf-0874003",
   "sourcesQueried": 89,
@@ -5546,5 +5492,63 @@
   "removed": [],
   "changed": [],
   "note": "+0 -0 ~0 pins"
+ },
+ {
+  "at": "2027-01-01T08:46:26+00:00",
+  "buildingId": "sf-0874003",
+  "sourcesQueried": 0,
+  "sourcesFailed": 0,
+  "ms": 516,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "error: fetch failed: {'message': 'Internal error: please include code 1efbc9dc-f329-4e56-b332-02a0ddf33f9e if you report the error', 'errorCode': 'internal-error', 'data': {'tag': '1efbc9dc-f329-4e56-b332-02a0ddf33f9e'}}\n"
+ },
+ {
+  "at": "2027-01-01T08:46:26+00:00",
+  "buildingId": "sf-1244030",
+  "sourcesQueried": 0,
+  "sourcesFailed": 0,
+  "ms": 11308,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "error: fetch failed: {'message': 'Internal error: please include code 94dc802f-114e-44c8-9e2f-507745c64b34 if you report the error', 'errorCode': 'internal-error', 'data': {'tag': '94dc802f-114e-44c8-9e2f-507745c64b34'}}\n"
+ },
+ {
+  "at": "2027-01-01T08:46:26+00:00",
+  "buildingId": "sf-3703081",
+  "sourcesQueried": 89,
+  "sourcesFailed": 22,
+  "ms": 78294,
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "pinId": "construction-3703081",
+    "label": "TYPE C · 5 STORIES"
+   },
+   {
+    "pinId": "occupancy-units",
+    "label": "72 RESIDENTIAL UNITS"
+   }
+  ],
+  "note": "+0 -0 ~2 pins"
+ },
+ {
+  "at": "2027-01-01T08:46:37+00:00",
+  "buildingId": "sf-3722080",
+  "sourcesQueried": 89,
+  "sourcesFailed": 22,
+  "ms": 66862,
+  "added": [],
+  "removed": [
+   {
+    "pinId": "construction-height",
+    "label": "HEIGHT 114.8 M OR 125.9 M: RECORDS DISAGREE"
+   }
+  ],
+  "changed": [],
+  "note": "+0 -1 ~0 pins"
  }
 ]
