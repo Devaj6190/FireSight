@@ -1,86 +1,5 @@
 [
  {
-  "at": "2026-12-02T11:02:10+00:00",
-  "buildingId": "sf-0874003",
-  "sourcesQueried": 89,
-  "sourcesFailed": 2,
-  "ms": 44643,
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "pinId": "permit-boilers",
-    "label": "4 BOILERS IN OPERATION"
-   },
-   {
-    "pinId": "aerial-trees",
-    "label": "5 STREET TREES AT CURB"
-   }
-  ],
-  "note": "+0 -0 ~2 pins"
- },
- {
-  "at": "2026-12-02T11:02:10+00:00",
-  "buildingId": "sf-1244030",
-  "sourcesQueried": 89,
-  "sourcesFailed": 3,
-  "ms": 58194,
-  "added": [],
-  "removed": [],
-  "changed": [],
-  "note": "+0 -0 ~0 pins"
- },
- {
-  "at": "2026-12-02T11:02:55+00:00",
-  "buildingId": "sf-3703081",
-  "sourcesQueried": 89,
-  "sourcesFailed": 3,
-  "ms": 41015,
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "pinId": "calls-12mo",
-    "label": "490 SFFD CALLS NEAR BLOCK, 12 MO"
-   }
-  ],
-  "note": "+0 -0 ~1 pins"
- },
- {
-  "at": "2026-12-02T11:03:08+00:00",
-  "buildingId": "sf-3722080",
-  "sourcesQueried": 89,
-  "sourcesFailed": 1,
-  "ms": 52394,
-  "added": [
-   {
-    "pinId": "construction-height",
-    "label": "HEIGHT 114.8 M OR 125.9 M: RECORDS DISAGREE"
-   },
-   {
-    "pinId": "inspection-639128",
-    "label": "HIGH RISE ANNUAL INSPECTION"
-   }
-  ],
-  "removed": [
-   {
-    "pinId": "inspection-596649",
-    "label": "HIGH RISE ANNUAL INSPECTION"
-   }
-  ],
-  "changed": [
-   {
-    "pinId": "permit-structural-202609158109",
-    "label": "STRUCTURAL WORK 2026"
-   },
-   {
-    "pinId": "calls-12mo",
-    "label": "192 SFFD CALLS NEAR BLOCK, 12 MO"
-   }
-  ],
-  "note": "+2 -1 ~2 pins"
- },
- {
   "at": "2026-12-03T13:39:01+00:00",
   "buildingId": "sf-0874003",
   "sourcesQueried": 0,
@@ -5538,6 +5457,59 @@
   "sourcesQueried": 89,
   "sourcesFailed": 3,
   "ms": 41731,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "+0 -0 ~0 pins"
+ },
+ {
+  "at": "2027-01-02T02:59:26+00:00",
+  "buildingId": "sf-0874003",
+  "sourcesQueried": 89,
+  "sourcesFailed": 2,
+  "ms": 44196,
+  "added": [],
+  "removed": [],
+  "changed": [
+   {
+    "pinId": "occupancy-units",
+    "label": "78 OR 79 UNITS: RECORDS DISAGREE"
+   },
+   {
+    "pinId": "occupancy-floor4-units",
+    "label": "9 UNITS KNOWN ON FLOOR 4"
+   }
+  ],
+  "note": "+0 -0 ~2 pins"
+ },
+ {
+  "at": "2027-01-02T02:59:26+00:00",
+  "buildingId": "sf-1244030",
+  "sourcesQueried": 89,
+  "sourcesFailed": 2,
+  "ms": 41326,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "+0 -0 ~0 pins"
+ },
+ {
+  "at": "2027-01-02T03:00:08+00:00",
+  "buildingId": "sf-3703081",
+  "sourcesQueried": 89,
+  "sourcesFailed": 2,
+  "ms": 60333,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "note": "+0 -0 ~0 pins"
+ },
+ {
+  "at": "2027-01-02T03:00:10+00:00",
+  "buildingId": "sf-3722080",
+  "sourcesQueried": 89,
+  "sourcesFailed": 4,
+  "ms": 44648,
   "added": [],
   "removed": [],
   "changed": [],
